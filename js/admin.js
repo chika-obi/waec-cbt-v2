@@ -1,0 +1,1 @@
+ /* Admin page scripts: CRUD operations, dashboard interactions */
